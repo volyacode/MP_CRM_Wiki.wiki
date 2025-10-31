@@ -51,6 +51,7 @@
   "siteId": 123,
   "domainName": "string",
   "userId": 123
+  "distributionDomain": "string"
 }
 ```
 
